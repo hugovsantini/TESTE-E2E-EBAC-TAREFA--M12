@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "mach-street-sweatshirt",
+    "nomeProduto": "Mach Street Sweatshirt",
+    "tamanho": "XS",
+    "cor": "Black",
+    "quantidade": 1
+  },
+  {
+    "slug": "aero-daily-fitness-tee",
+    "nomeProduto": "Aero Daily Fitness Tee",
+    "tamanho": "XL",
+    "cor": "Yellow",
+    "quantidade": 1
+  },
+  {
+    "slug": "aether-gym-pant",
+    "nomeProduto": "Aether Gym Pant",
+    "tamanho": "36",
+    "cor": "Green",
+    "quantidade": 1
+  },
+  {
+    "slug": "arcadio-gym-short",
+    "nomeProduto": "Arcadio Gym Short",
+    "tamanho": "34",
+    "cor": "Black",
+    "quantidade": 1
+  }
+]
